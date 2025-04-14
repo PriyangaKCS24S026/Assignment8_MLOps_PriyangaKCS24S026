@@ -19,8 +19,7 @@ Kindly pull the data using below commands
 Given below is the folder structure,
 
 ●​ Handwriting_recognition_logged2.py - This is the codebase of keras handwriting
-recognition model with mlflow parts added to log parameters, model and register model.
-- Task 1
+recognition model with mlflow parts added to log parameters, model and register model - Task 1
 ●​ Requirements.txt - Libraries required for this assignment.
 ●​ Run.log - Log file generated when running the above python file
 ●​ plots / - Folder contains the figures generated while training and testing the model
