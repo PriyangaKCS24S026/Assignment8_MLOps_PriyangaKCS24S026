@@ -18,6 +18,8 @@ Kindly pull the data using below commands
 
 Given below is the folder structure,
 
+All codes are inside IAM_Words folder
+
 ●​ Handwriting_recognition_logged2.py - This is the codebase of keras handwriting
 recognition model with mlflow parts added to log parameters, model and register model - Task 1
 ●​ Requirements.txt - Libraries required for this assignment.
