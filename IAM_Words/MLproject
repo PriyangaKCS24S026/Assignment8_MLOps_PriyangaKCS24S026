@@ -1,0 +1,15 @@
+name: handwriting_recognition
+
+conda_env: conda.yaml
+
+entry_points:
+  main:
+    parameters:
+      seed: {type: int, default: 42}
+    command: "python handwriting_recognition_logged2.py --seed {seed}"
+  
+  predict:
+    parameters:
+      model_uri: {type: string}
+      image_path: {type: string}
+    command: "python predict.py --model-uri {model_uri} --image-path {image_path}"

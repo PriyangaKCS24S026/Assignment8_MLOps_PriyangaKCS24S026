@@ -1,0 +1,40 @@
+2025-04-14 19:32:30,931 [INFO] Total training samples: 86810
+2025-04-14 19:32:30,932 [INFO] Total validation samples: 4823
+2025-04-14 19:32:30,932 [INFO] Total test samples: 4823
+2025-04-14 19:32:31,410 [INFO] Maximum length: 21
+2025-04-14 19:32:31,410 [INFO] Vocab size: 78
+2025-04-14 19:32:32,939 [INFO] Started MLflow run.
+2025-04-14 19:35:36,341 [INFO] Mean edit distance for epoch 1: 20.4523
+2025-04-14 19:38:30,568 [INFO] Mean edit distance for epoch 2: 20.1574
+2025-04-14 19:41:20,964 [INFO] Mean edit distance for epoch 3: 19.8928
+2025-04-14 19:41:26,006 [INFO] Training completed and model registered successfully.
+2025-04-14 19:41:30,380 [INFO] Total training samples: 86810
+2025-04-14 19:41:30,380 [INFO] Total validation samples: 4823
+2025-04-14 19:41:30,380 [INFO] Total test samples: 4823
+2025-04-14 19:41:30,856 [INFO] Maximum length: 21
+2025-04-14 19:41:30,856 [INFO] Vocab size: 78
+2025-04-14 19:41:32,367 [INFO] Started MLflow run.
+2025-04-14 19:44:37,534 [INFO] Mean edit distance for epoch 1: 20.6356
+2025-04-14 19:47:31,669 [INFO] Mean edit distance for epoch 2: 20.3477
+2025-04-14 19:50:25,588 [INFO] Mean edit distance for epoch 3: 20.0938
+2025-04-14 19:50:30,599 [INFO] Training completed and model registered successfully.
+2025-04-14 19:50:34,976 [INFO] Total training samples: 86810
+2025-04-14 19:50:34,976 [INFO] Total validation samples: 4823
+2025-04-14 19:50:34,976 [INFO] Total test samples: 4823
+2025-04-14 19:50:35,456 [INFO] Maximum length: 21
+2025-04-14 19:50:35,456 [INFO] Vocab size: 78
+2025-04-14 19:50:36,996 [INFO] Started MLflow run.
+2025-04-14 19:53:44,146 [INFO] Mean edit distance for epoch 1: 20.5557
+2025-04-14 19:56:38,370 [INFO] Mean edit distance for epoch 2: 20.1689
+2025-04-14 19:59:37,584 [INFO] Mean edit distance for epoch 3: 19.9024
+2025-04-14 19:59:43,931 [INFO] Training completed and model registered successfully.
+2025-04-14 20:59:09,729 [INFO] Total training samples: 86810
+2025-04-14 20:59:09,730 [INFO] Total validation samples: 4823
+2025-04-14 20:59:09,730 [INFO] Total test samples: 4823
+2025-04-14 20:59:10,234 [INFO] Maximum length: 21
+2025-04-14 20:59:10,234 [INFO] Vocab size: 78
+2025-04-14 20:59:12,143 [INFO] Started MLflow run.
+2025-04-14 21:02:41,826 [INFO] Mean edit distance for epoch 1: 20.4523
+2025-04-14 21:08:17,517 [INFO] Mean edit distance for epoch 2: 20.1574
+2025-04-14 21:13:58,620 [INFO] Mean edit distance for epoch 3: 19.8928
+2025-04-14 21:14:06,698 [INFO] Training completed and model registered successfully.
